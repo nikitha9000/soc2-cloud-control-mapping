@@ -1,0 +1,11 @@
+﻿Control ID,Requirement,Technical Implementation,Evidence Required,Status
+CC6.1,Logical access security,IAM access management,IAM configuration evidence,Planned
+CC6.2,User registration and authorization,Role-based access control,Role configuration evidence,Planned
+CC6.3,Access modification and removal,User access review,Access review records,Planned
+CC6.6,External access restrictions,S3 public access block,Public access configuration,Planned
+CC6.7,Data transmission protection,TLS enforcement,Encryption policy evidence,Planned
+CC6.8,Malicious software protection,Security detection design,Security monitoring evidence,Planned
+CC7.2,Security monitoring,CloudTrail logging,Logging configuration,Planned
+CC7.3,Security event evaluation,Automated security validation,Test results,Planned
+CC8.1,Change management,Terraform and Git,Commit records,Planned
+CC9.2,Risk mitigation,Third-party risk management,Risk register,Planned

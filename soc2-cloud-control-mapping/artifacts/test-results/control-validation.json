@@ -1,0 +1,11 @@
+{
+    "project": "SOC 2 Cloud Security Control Mapping",
+    "assessment_time_utc": "2026-12-29T15:37:39.066798+00:00",
+    "assessment_type": "Local policy evaluation",
+    "policy_file": "policies/soc2.rego",
+    "input_file": "artifacts/configuration-evidence/control-input.json",
+    "status": "PASS",
+    "violation_count": 0,
+    "violations": [],
+    "aws_deployment_verified": false
+}

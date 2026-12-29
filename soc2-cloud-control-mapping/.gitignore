@@ -1,0 +1,14 @@
+﻿.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+﻿{
+    "s3":  {
+               "public_access_blocked":  true,
+               "encryption_enabled":  true,
+               "https_only":  true
+           },
+    "cloudtrail":  {
+                       "logging_enabled":  true,
+                       "multi_region":  true
+                   }
+}
